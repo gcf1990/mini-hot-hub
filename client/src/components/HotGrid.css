@@ -1,0 +1,14 @@
+/* 热榜卡片网格（继承 V0.1 样式） */
+
+.hot-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* 响应式：≤900px 单列 */
+@media (max-width: 900px) {
+  .hot-grid {
+    grid-template-columns: 1fr;
+  }
+}

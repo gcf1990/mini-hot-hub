@@ -1,0 +1,16 @@
+/* 卡片内空状态 */
+
+.empty-state {
+  text-align: center;
+  padding: 40px 18px 32px;
+  color: var(--muted);
+}
+
+.empty-icon {
+  font-size: 32px;
+}
+
+.empty-text {
+  margin: 12px 0 0;
+  font-size: 14px;
+}

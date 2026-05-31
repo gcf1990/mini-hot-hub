@@ -1,0 +1,125 @@
+/* 骨架屏 — 3 列网格，与真实卡片布局一致 */
+
+.skeleton-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.skeleton-card {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.skeleton-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 18px 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.skeleton-platform-mark {
+  width: 10px;
+  height: 28px;
+  border-radius: 99px;
+  background: #e6e8eb;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.skeleton-title {
+  width: 80px;
+  height: 18px;
+  border-radius: 4px;
+  background: #e6e8eb;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.skeleton-badge {
+  width: 56px;
+  height: 20px;
+  border-radius: 999px;
+  background: #e6e8eb;
+  margin-left: auto;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.skeleton-list {
+  padding: 6px 0;
+}
+
+.skeleton-item {
+  display: grid;
+  grid-template-columns: 30px 1fr auto;
+  gap: 10px;
+  align-items: center;
+  min-height: 42px;
+  padding: 0 18px;
+  border-bottom: 1px solid #f0f1f3;
+}
+
+.skeleton-item:last-child {
+  border-bottom: none;
+}
+
+.skeleton-rank {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: #e6e8eb;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.skeleton-text {
+  height: 14px;
+  border-radius: 4px;
+  background: #e6e8eb;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.skeleton-heat {
+  width: 48px;
+  height: 12px;
+  border-radius: 4px;
+  background: #e6e8eb;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.skeleton-footer {
+  border-top: 1px solid var(--line);
+  padding: 10px 18px 12px;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+/* 响应式：≤900px 单列 */
+@media (max-width: 900px) {
+  .skeleton-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 响应式：≤520px 收紧间距 */
+@media (max-width: 520px) {
+  .skeleton-header,
+  .skeleton-footer {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .skeleton-item {
+    padding: 0 14px;
+  }
+}

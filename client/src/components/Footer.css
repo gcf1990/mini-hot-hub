@@ -1,0 +1,10 @@
+/* 页脚 */
+
+.site-footer {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: 8px 24px 28px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}

@@ -1,0 +1,14 @@
+/* 页面布局（继承 V0.1 样式） */
+
+.page {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* 响应式 */
+@media (max-width: 520px) {
+  .page {
+    padding: 14px;
+  }
+}

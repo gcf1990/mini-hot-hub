@@ -1,0 +1,111 @@
+/* 热榜卡片（继承 V0.1 样式） */
+
+.hot-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+}
+
+/* ------- 卡片头部 ------- */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 18px 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.platform {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.platform-mark {
+  width: 10px;
+  height: 28px;
+  border-radius: 99px;
+  background: var(--platform-color, var(--accent));
+  flex-shrink: 0;
+}
+
+.platform-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 750;
+}
+
+.board-name {
+  display: inline-block;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+/* ------- 榜单列表 ------- */
+.rank-list {
+  margin: 0;
+  padding: 6px 0;
+  list-style: none;
+}
+
+/* ------- 卡片状态（initializing / error） ------- */
+.card-state {
+  text-align: center;
+  padding: 40px 18px 32px;
+  color: var(--muted);
+}
+
+.card-state-text {
+  font-size: 14px;
+}
+
+/* ------- 错误卡片 ------- */
+.card-state-error {
+  padding-top: 32px;
+  padding-bottom: 24px;
+}
+
+.card-error-message {
+  margin: 0 0 16px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.card-source-link {
+  display: inline-block;
+  font-size: 13px;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.card-source-link:hover {
+  text-decoration: underline;
+}
+
+/* ------- 卡片底部 ------- */
+.card-footer {
+  border-top: 1px solid var(--line);
+  padding: 10px 18px 12px;
+  color: var(--muted);
+  font-size: 12px;
+  text-align: right;
+}
+
+/* 响应式：≤520px 收紧内边距 */
+@media (max-width: 520px) {
+  .card-header {
+    padding: 14px 14px 12px;
+  }
+
+  .card-footer {
+    padding: 10px 14px 12px;
+  }
+}
